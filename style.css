@@ -1,0 +1,119 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff8f0;
+    color: #333;
+}
+
+header {
+    background-color: #ebe6e1;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 38px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+/* Khu vực hiển thị thông tin */
+
+#display {
+    min-height: 100px;
+    background-color: white;
+    border: 3px solid #f7f5f3;
+    border-radius: 15px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 30px;
+
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Gallery */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 250px;
+
+    object-fit: cover;
+
+    border-radius: 15px;
+    border: 4px solid white;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* Khi di chuột vào */
+
+.gallery img:hover {
+    transform: scale(1.05);
+    border-color: #eeeae7;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Khi dùng phím Tab */
+
+.gallery img:focus {
+    transform: scale(1.05);
+
+    border-color: #f0ebe9;
+
+    outline: 4px solid #f0eee9;
+    outline-offset: 4px;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+footer {
+    text-align: center;
+    background-color: #eeebe9;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Responsive */
+
+@media (max-width: 800px) {
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+}
